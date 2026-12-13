@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.azure/
+*.pem
+*.key
+*.pfx
+*.p12
